@@ -1,0 +1,40 @@
+D:\My Project\ParkingLotSystem\bin\Debug\net10.0\ParkingLotSystem.exe
+D:\My Project\ParkingLotSystem\bin\Debug\net10.0\ParkingLotSystem.deps.json
+D:\My Project\ParkingLotSystem\bin\Debug\net10.0\ParkingLotSystem.runtimeconfig.json
+D:\My Project\ParkingLotSystem\bin\Debug\net10.0\ParkingLotSystem.dll
+D:\My Project\ParkingLotSystem\bin\Debug\net10.0\ParkingLotSystem.pdb
+D:\My Project\ParkingLotSystem\obj\Debug\net10.0\ParkingLotSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\My Project\ParkingLotSystem\obj\Debug\net10.0\ParkingLotSystem.AssemblyInfoInputs.cache
+D:\My Project\ParkingLotSystem\obj\Debug\net10.0\ParkingLotSystem.AssemblyInfo.cs
+D:\My Project\ParkingLotSystem\obj\Debug\net10.0\ParkingLotSystem.csproj.CoreCompileInputs.cache
+D:\My Project\ParkingLotSystem\obj\Debug\net10.0\ParkingLotSystem.dll
+D:\My Project\ParkingLotSystem\obj\Debug\net10.0\refint\ParkingLotSystem.dll
+D:\My Project\ParkingLotSystem\obj\Debug\net10.0\ParkingLotSystem.pdb
+D:\My Project\ParkingLotSystem\obj\Debug\net10.0\ParkingLotSystem.genruntimeconfig.cache
+D:\My Project\ParkingLotSystem\obj\Debug\net10.0\ref\ParkingLotSystem.dll
+D:\My Project\C# app\ParkingLotSystem\bin\Debug\net10.0\ParkingLotSystem.staticwebassets.endpoints.json
+D:\My Project\C# app\ParkingLotSystem\bin\Debug\net10.0\ParkingLotSystem.exe
+D:\My Project\C# app\ParkingLotSystem\bin\Debug\net10.0\ParkingLotSystem.deps.json
+D:\My Project\C# app\ParkingLotSystem\bin\Debug\net10.0\ParkingLotSystem.runtimeconfig.json
+D:\My Project\C# app\ParkingLotSystem\bin\Debug\net10.0\ParkingLotSystem.dll
+D:\My Project\C# app\ParkingLotSystem\bin\Debug\net10.0\ParkingLotSystem.pdb
+D:\My Project\C# app\ParkingLotSystem\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\My Project\C# app\ParkingLotSystem\obj\Debug\net10.0\ParkingLotSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\My Project\C# app\ParkingLotSystem\obj\Debug\net10.0\ParkingLotSystem.AssemblyInfoInputs.cache
+D:\My Project\C# app\ParkingLotSystem\obj\Debug\net10.0\ParkingLotSystem.AssemblyInfo.cs
+D:\My Project\C# app\ParkingLotSystem\obj\Debug\net10.0\ParkingLotSystem.csproj.CoreCompileInputs.cache
+D:\My Project\C# app\ParkingLotSystem\obj\Debug\net10.0\ParkingLotSystem.MvcApplicationPartsAssemblyInfo.cache
+D:\My Project\C# app\ParkingLotSystem\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\My Project\C# app\ParkingLotSystem\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\My Project\C# app\ParkingLotSystem\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\My Project\C# app\ParkingLotSystem\obj\Debug\net10.0\scopedcss\bundle\ParkingLotSystem.styles.css
+D:\My Project\C# app\ParkingLotSystem\obj\Debug\net10.0\staticwebassets.build.json
+D:\My Project\C# app\ParkingLotSystem\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\My Project\C# app\ParkingLotSystem\obj\Debug\net10.0\staticwebassets.development.json
+D:\My Project\C# app\ParkingLotSystem\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\My Project\C# app\ParkingLotSystem\obj\Debug\net10.0\swae.build.ex.cache
+D:\My Project\C# app\ParkingLotSystem\obj\Debug\net10.0\ParkingLotSystem.dll
+D:\My Project\C# app\ParkingLotSystem\obj\Debug\net10.0\refint\ParkingLotSystem.dll
+D:\My Project\C# app\ParkingLotSystem\obj\Debug\net10.0\ParkingLotSystem.pdb
+D:\My Project\C# app\ParkingLotSystem\obj\Debug\net10.0\ParkingLotSystem.genruntimeconfig.cache
+D:\My Project\C# app\ParkingLotSystem\obj\Debug\net10.0\ref\ParkingLotSystem.dll

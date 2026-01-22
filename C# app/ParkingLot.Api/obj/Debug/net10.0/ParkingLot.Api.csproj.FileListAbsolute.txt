@@ -1,0 +1,83 @@
+D:\My Project\ParkingLot.Api\bin\Debug\net10.0\ParkingLotSystem.deps.json
+D:\My Project\ParkingLot.Api\bin\Debug\net10.0\ParkingLotSystem.runtimeconfig.json
+D:\My Project\ParkingLot.Api\bin\Debug\net10.0\ParkingLotSystem.exe
+D:\My Project\ParkingLot.Api\bin\Debug\net10.0\appsettings.Development.json
+D:\My Project\ParkingLot.Api\bin\Debug\net10.0\appsettings.json
+D:\My Project\ParkingLot.Api\bin\Debug\net10.0\ParkingLot.Api.staticwebassets.endpoints.json
+D:\My Project\ParkingLot.Api\bin\Debug\net10.0\ParkingLot.Api.exe
+D:\My Project\ParkingLot.Api\bin\Debug\net10.0\ParkingLot.Api.deps.json
+D:\My Project\ParkingLot.Api\bin\Debug\net10.0\ParkingLot.Api.runtimeconfig.json
+D:\My Project\ParkingLot.Api\bin\Debug\net10.0\ParkingLot.Api.dll
+D:\My Project\ParkingLot.Api\bin\Debug\net10.0\ParkingLot.Api.pdb
+D:\My Project\ParkingLot.Api\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+D:\My Project\ParkingLot.Api\bin\Debug\net10.0\Microsoft.OpenApi.dll
+D:\My Project\ParkingLot.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\My Project\ParkingLot.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\My Project\ParkingLot.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\My Project\ParkingLot.Api\bin\Debug\net10.0\ParkingLotSystem.dll
+D:\My Project\ParkingLot.Api\bin\Debug\net10.0\ParkingLotSystem.pdb
+D:\My Project\ParkingLot.Api\obj\Debug\net10.0\ParkingLot.Api.csproj.AssemblyReference.cache
+D:\My Project\ParkingLot.Api\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\My Project\ParkingLot.Api\obj\Debug\net10.0\ParkingLot.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\My Project\ParkingLot.Api\obj\Debug\net10.0\ParkingLot.Api.AssemblyInfoInputs.cache
+D:\My Project\ParkingLot.Api\obj\Debug\net10.0\ParkingLot.Api.AssemblyInfo.cs
+D:\My Project\ParkingLot.Api\obj\Debug\net10.0\ParkingLot.Api.csproj.CoreCompileInputs.cache
+D:\My Project\ParkingLot.Api\obj\Debug\net10.0\ParkingLot.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\My Project\ParkingLot.Api\obj\Debug\net10.0\ParkingLot.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\My Project\ParkingLot.Api\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\My Project\ParkingLot.Api\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\My Project\ParkingLot.Api\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\My Project\ParkingLot.Api\obj\Debug\net10.0\scopedcss\bundle\ParkingLot.Api.styles.css
+D:\My Project\ParkingLot.Api\obj\Debug\net10.0\staticwebassets.build.json
+D:\My Project\ParkingLot.Api\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\My Project\ParkingLot.Api\obj\Debug\net10.0\staticwebassets.development.json
+D:\My Project\ParkingLot.Api\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\My Project\ParkingLot.Api\obj\Debug\net10.0\swae.build.ex.cache
+D:\My Project\ParkingLot.Api\obj\Debug\net10.0\ParkingL.515515BA.Up2Date
+D:\My Project\ParkingLot.Api\obj\Debug\net10.0\ParkingLot.Api.dll
+D:\My Project\ParkingLot.Api\obj\Debug\net10.0\refint\ParkingLot.Api.dll
+D:\My Project\ParkingLot.Api\obj\Debug\net10.0\ParkingLot.Api.pdb
+D:\My Project\ParkingLot.Api\obj\Debug\net10.0\ParkingLot.Api.genruntimeconfig.cache
+D:\My Project\ParkingLot.Api\obj\Debug\net10.0\ref\ParkingLot.Api.dll
+D:\My Project\C# app\ParkingLot.Api\bin\Debug\net10.0\ParkingLotSystem.deps.json
+D:\My Project\C# app\ParkingLot.Api\bin\Debug\net10.0\ParkingLotSystem.runtimeconfig.json
+D:\My Project\C# app\ParkingLot.Api\bin\Debug\net10.0\ParkingLotSystem.staticwebassets.endpoints.json
+D:\My Project\C# app\ParkingLot.Api\bin\Debug\net10.0\ParkingLotSystem.exe
+D:\My Project\C# app\ParkingLot.Api\bin\Debug\net10.0\appsettings.Development.json
+D:\My Project\C# app\ParkingLot.Api\bin\Debug\net10.0\appsettings.json
+D:\My Project\C# app\ParkingLot.Api\bin\Debug\net10.0\ParkingLot.Api.staticwebassets.endpoints.json
+D:\My Project\C# app\ParkingLot.Api\bin\Debug\net10.0\ParkingLot.Api.exe
+D:\My Project\C# app\ParkingLot.Api\bin\Debug\net10.0\ParkingLot.Api.deps.json
+D:\My Project\C# app\ParkingLot.Api\bin\Debug\net10.0\ParkingLot.Api.runtimeconfig.json
+D:\My Project\C# app\ParkingLot.Api\bin\Debug\net10.0\ParkingLot.Api.dll
+D:\My Project\C# app\ParkingLot.Api\bin\Debug\net10.0\ParkingLot.Api.pdb
+D:\My Project\C# app\ParkingLot.Api\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+D:\My Project\C# app\ParkingLot.Api\bin\Debug\net10.0\Microsoft.OpenApi.dll
+D:\My Project\C# app\ParkingLot.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\My Project\C# app\ParkingLot.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\My Project\C# app\ParkingLot.Api\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\My Project\C# app\ParkingLot.Api\bin\Debug\net10.0\ParkingLotSystem.dll
+D:\My Project\C# app\ParkingLot.Api\bin\Debug\net10.0\ParkingLotSystem.pdb
+D:\My Project\C# app\ParkingLot.Api\obj\Debug\net10.0\ParkingLot.Api.csproj.AssemblyReference.cache
+D:\My Project\C# app\ParkingLot.Api\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\My Project\C# app\ParkingLot.Api\obj\Debug\net10.0\ParkingLot.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\My Project\C# app\ParkingLot.Api\obj\Debug\net10.0\ParkingLot.Api.AssemblyInfoInputs.cache
+D:\My Project\C# app\ParkingLot.Api\obj\Debug\net10.0\ParkingLot.Api.AssemblyInfo.cs
+D:\My Project\C# app\ParkingLot.Api\obj\Debug\net10.0\ParkingLot.Api.csproj.CoreCompileInputs.cache
+D:\My Project\C# app\ParkingLot.Api\obj\Debug\net10.0\ParkingLot.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\My Project\C# app\ParkingLot.Api\obj\Debug\net10.0\ParkingLot.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\My Project\C# app\ParkingLot.Api\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\My Project\C# app\ParkingLot.Api\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\My Project\C# app\ParkingLot.Api\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\My Project\C# app\ParkingLot.Api\obj\Debug\net10.0\scopedcss\bundle\ParkingLot.Api.styles.css
+D:\My Project\C# app\ParkingLot.Api\obj\Debug\net10.0\staticwebassets.build.json
+D:\My Project\C# app\ParkingLot.Api\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\My Project\C# app\ParkingLot.Api\obj\Debug\net10.0\staticwebassets.development.json
+D:\My Project\C# app\ParkingLot.Api\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\My Project\C# app\ParkingLot.Api\obj\Debug\net10.0\swae.build.ex.cache
+D:\My Project\C# app\ParkingLot.Api\obj\Debug\net10.0\ParkingL.515515BA.Up2Date
+D:\My Project\C# app\ParkingLot.Api\obj\Debug\net10.0\ParkingLot.Api.dll
+D:\My Project\C# app\ParkingLot.Api\obj\Debug\net10.0\refint\ParkingLot.Api.dll
+D:\My Project\C# app\ParkingLot.Api\obj\Debug\net10.0\ParkingLot.Api.pdb
+D:\My Project\C# app\ParkingLot.Api\obj\Debug\net10.0\ParkingLot.Api.genruntimeconfig.cache
+D:\My Project\C# app\ParkingLot.Api\obj\Debug\net10.0\ref\ParkingLot.Api.dll
