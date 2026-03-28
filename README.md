@@ -1,2 +1,2 @@
 # MyParkingLot
-Parking Lot application for Zeiss
+Parking Lot application.
